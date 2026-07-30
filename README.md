@@ -1,5 +1,5 @@
-# 💫 About Me:
-🎓 B.Sc Biomedical Science (3rd Year)<br><br>🔬 Interested in:<br>- Biomedical Research<br>- Digital Health Systems<br>- Bioinformatics<br>- Healthcare Innovation<br><br>🚀 Currently Building:<br>- **RaktSetu** – A national digital blood donation network<br>- **ClearMed** – A hospital transparency and rating platform<br>
+# About Me:
+🎓 M.Sc Systems and Computational Biology<br><br>🔬 Interested in:<br>- Biomedical Research<br>- Digital Health Systems<br>- Bioinformatics<br>- Healthcare Innovation<br><br>🚀 Currently Building:<br>- **RaktSetu** – A national digital blood donation network<br>- **ClearMed** – A hospital transparency and rating platform<br>
 
 
 ## 🌐 Socials:
